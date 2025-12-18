@@ -1,6 +1,6 @@
 # Hi there 👋 Welcome to Anvod Studio
 
-We build **fast, beautiful Hugo and Jekyll themes** for developers, creators, and agencies.
+We build fast, beautiful **Hugo** and **Jekyll** themes for developers, creators, and agencies.
 
 ---
 
